@@ -1,0 +1,95 @@
+body {
+    background-color: beige;
+     font-family: "Luxurious Roman", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.Title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 2rem;
+}
+
+.Title h1,
+.Title h2 {
+  text-align: center;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  margin-top: 35px;
+  gap: 15px;
+}
+
+#banner {
+  width: 100%;
+  height: 100%;
+}
+
+.projects {
+  width: 350x;
+  height: 168px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border: 2px solid black;
+}
+
+.P1 {
+display: flex;
+text-align: center;
+flex-direction: column;
+}
+
+.P2 {
+display: flex;
+text-align: center;
+flex-direction: column;
+}
+
+.P3 {
+display: flex;
+text-align: center;
+flex-direction: column;
+}
+
+.P4 {
+display: flex;
+text-align: center;
+flex-direction: column;
+}
+
+.selfPortrait {
+  width: 200px;
+  height: auto;
+  margin:auto;
+  margin-right: 5px;
+    border: 2px solid black;
+}
+
+.Portrait {
+  display: flex;
+  justify-content: flex-start;
+}
+
+a { 
+  transition: all 0.3s ease-in-out;
+}
+a:hover {
+  border-radius: 2px;
+  height: auto;
+  margin-top: -25px;
+ margin-bottom: -10px;
+  margin-left: 20px;
+    margin-right: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+p {
+  font-size: 20px;
+}
